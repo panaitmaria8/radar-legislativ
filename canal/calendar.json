@@ -1,0 +1,21 @@
+{
+  "_info": "Calendar orientativ al obligațiilor recurente. Termenele căzute în weekend/sărbătoare legală se mută automat pe prima zi lucrătoare. Puteți adăuga obligații proprii (frecventa: lunar | trimestrial | anual | luni_specifice; zi: număr sau \"ultima\"). Aplicația monitorizează separat calendarul oficial ANAF și vă anunță dacă acesta se modifică.",
+  "obligatii": [
+    {"cod": "D112", "titlu": "D112 – contribuții sociale, impozit pe venit și evidența nominală a asiguraților", "domeniu": "Salarizare", "frecventa": "lunar", "zi": 25, "detalii": "Depunere și plată CAS, CASS, CAM, impozit pe salarii pentru luna anterioară."},
+    {"cod": "PLATA-SAL", "titlu": "Plata impozitului pe salarii și a contribuțiilor reținute", "domeniu": "Salarizare", "frecventa": "lunar", "zi": 25, "detalii": "Pentru veniturile din salarii aferente lunii anterioare."},
+    {"cod": "D100", "titlu": "D100 – declarația privind obligațiile de plată la bugetul de stat (lunar)", "domeniu": "Fiscalitate", "frecventa": "lunar", "zi": 25, "detalii": "Impozite reținute la sursă (ex. dividende, nerezidenți) și alte obligații lunare."},
+    {"cod": "D100-T", "titlu": "D100 – impozit pe profit / impozit microîntreprinderi (trimestrial)", "domeniu": "Fiscalitate", "frecventa": "trimestrial", "luni": [1, 4, 7, 10], "zi": 25, "detalii": "Pentru trimestrul încheiat (trimestrul IV are regim specific – verificați)."},
+    {"cod": "D300", "titlu": "D300 – decontul de TVA (perioadă fiscală lunară)", "domeniu": "Fiscalitate", "frecventa": "lunar", "zi": 25, "detalii": "Și plata TVA de plată."},
+    {"cod": "D300-T", "titlu": "D300 – decontul de TVA (perioadă fiscală trimestrială)", "domeniu": "Fiscalitate", "frecventa": "trimestrial", "luni": [1, 4, 7, 10], "zi": 25, "detalii": ""},
+    {"cod": "D394", "titlu": "D394 – declarația informativă privind livrările/achizițiile pe teritoriul național", "domeniu": "Fiscalitate", "frecventa": "lunar", "zi": 25, "detalii": "Conform perioadei fiscale de TVA."},
+    {"cod": "D390", "titlu": "D390 VIES – declarația recapitulativă livrări/achiziții intracomunitare", "domeniu": "Fiscalitate", "frecventa": "lunar", "zi": 25, "detalii": "Doar dacă au existat operațiuni intracomunitare."},
+    {"cod": "D406", "titlu": "D406 SAF-T – fișierul standard de control fiscal", "domeniu": "Fiscalitate", "frecventa": "lunar", "zi": "ultima", "detalii": "Ultima zi a lunii următoare perioadei de raportare (lunar sau trimestrial, după caz)."},
+    {"cod": "D205", "titlu": "D205 – declarația informativă privind impozitul reținut la sursă", "domeniu": "Fiscalitate", "frecventa": "anual", "luna": 2, "zi": "ultima", "detalii": "Pentru anul anterior."},
+    {"cod": "D207", "titlu": "D207 – declarația informativă privind impozitul reținut la sursă pentru nerezidenți", "domeniu": "Fiscalitate", "frecventa": "anual", "luna": 2, "zi": "ultima", "detalii": ""},
+    {"cod": "D212", "titlu": "D212 – Declarația unică (persoane fizice)", "domeniu": "Fiscalitate", "frecventa": "anual", "luna": 5, "zi": 25, "detalii": "Venituri realizate în anul anterior și CASS/CAS datorate."},
+    {"cod": "SF-ANUALE", "titlu": "Situațiile financiare anuale (150 de zile de la încheierea exercițiului)", "domeniu": "Contabilitate", "frecventa": "anual", "luna": 5, "zi": 30, "detalii": "Pentru exercițiul financiar = an calendaristic. Entitățile inactive: declarația de inactivitate în 60 de zile."},
+    {"cod": "D101", "titlu": "D101 – declarația anuală privind impozitul pe profit", "domeniu": "Fiscalitate", "frecventa": "anual", "luna": 6, "zi": 25, "detalii": "Pentru anul fiscal = an calendaristic."},
+    {"cod": "INVENTAR", "titlu": "Pregătire inventariere anuală a patrimoniului", "domeniu": "Contabilitate", "frecventa": "anual", "luna": 12, "zi": 15, "detalii": "Memento intern – ajustați după procedura firmei.", "muta_pe_zi_lucratoare": false},
+    {"cod": "CO-PLAN", "titlu": "Programarea concediilor de odihnă pentru anul următor", "domeniu": "HR", "frecventa": "anual", "luna": 12, "zi": 31, "detalii": "Memento: Codul muncii prevede programarea colectivă sau individuală până la sfârșitul anului.", "muta_pe_zi_lucratoare": false}
+  ]
+}
