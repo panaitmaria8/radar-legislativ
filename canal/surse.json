@@ -61,7 +61,9 @@
    "importanta": "ridicata",
    "domenii_implicite": [
     "Fiscalitate"
-   ]
+   ],
+   "activ": false,
+   "nota": "Pagina ANAF necesită JavaScript și nu poate fi citită automat; termenele vin din calendarul aplicației."
   },
   {
    "id": "mmuncii-rss",
@@ -296,6 +298,455 @@
    "institutie": "presă",
    "tip": "rss",
    "url": "https://www.zf.ro/rss",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "gov-rss",
+   "nume": "Guvernul României – știri, comunicate, acte adoptate",
+   "institutie": "Guvern",
+   "tip": "rss",
+   "url": "https://gov.ro/ro/rss",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "Fiscalitate",
+    "HR"
+   ]
+  },
+  {
+   "id": "presedintie-rss",
+   "nume": "Președinția – decrete de promulgare a legilor",
+   "institutie": "Președinție",
+   "tip": "rss",
+   "url": "https://www.presidency.ro/ro/rss",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "Fiscalitate",
+    "HR"
+   ]
+  },
+  {
+   "id": "mmuncii-transparenta",
+   "nume": "Ministerul Muncii – Transparență decizională (proiecte)",
+   "institutie": "MMSS",
+   "tip": "pagina_linkuri",
+   "url": "https://mmuncii.gov.ro/transparenta-decizionala/",
+   "oficial": true,
+   "model_link": "mmuncii\\.gov\\.ro/(ordonanta|hotarare|lege|ordin|proiect)",
+   "domenii_implicite": [
+    "HR",
+    "Salarizare"
+   ]
+  },
+  {
+   "id": "anaf-cod-fiscal",
+   "nume": "Codul fiscal actualizat (ANAF) – ultima actualizare",
+   "institutie": "ANAF",
+   "tip": "pagina_modificari",
+   "url": "https://static.anaf.ro/static/10/Anaf/legislatie/Cod_fiscal_norme_2023.htm",
+   "oficial": true,
+   "domenii_implicite": [
+    "Fiscalitate",
+    "Salarizare"
+   ],
+   "timeout": 90,
+   "importanta": "ridicata",
+   "limita_text": 1500
+  },
+  {
+   "id": "mf-efactura-legislatie",
+   "nume": "RO e-Factura – Legislație",
+   "institutie": "MF",
+   "tip": "pagina_modificari",
+   "url": "https://mfinante.gov.ro/ro/web/efactura/legislatie",
+   "oficial": true,
+   "domenii_implicite": [
+    "Fiscalitate",
+    "Contabilitate"
+   ],
+   "timeout": 90
+  },
+  {
+   "id": "mf-etransport-legislatie",
+   "nume": "RO e-Transport – Legislație",
+   "institutie": "MF",
+   "tip": "pagina_modificari",
+   "url": "https://mfinante.gov.ro/ro/web/etransport/legislatie",
+   "oficial": true,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ],
+   "timeout": 90
+  },
+  {
+   "id": "mf-etransport-tehnic",
+   "nume": "RO e-Transport – Informații tehnice",
+   "institutie": "MF",
+   "tip": "pagina_modificari",
+   "url": "https://mfinante.gov.ro/ro/web/etransport/informatii-tehnice",
+   "oficial": true,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ],
+   "timeout": 90
+  },
+  {
+   "id": "mf-tva",
+   "nume": "Ministerul Finanțelor – InfoTVA",
+   "institutie": "MF",
+   "tip": "pagina_modificari",
+   "url": "https://mfinante.gov.ro/ro/web/site/tva",
+   "oficial": true,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ],
+   "timeout": 90
+  },
+  {
+   "id": "itm-legislatie",
+   "nume": "Inspecția Muncii – Legislația muncii",
+   "institutie": "Inspecția Muncii",
+   "tip": "pagina_modificari",
+   "url": "https://www.inspectiamuncii.ro/legislatie",
+   "oficial": true,
+   "domenii_implicite": [
+    "HR"
+   ],
+   "timeout": 90
+  },
+  {
+   "id": "anofm-legislatie",
+   "nume": "ANOFM – Legislație",
+   "institutie": "ANOFM",
+   "tip": "pagina_modificari",
+   "url": "https://www.anofm.ro/legislatie/",
+   "oficial": true,
+   "domenii_implicite": [
+    "HR"
+   ],
+   "timeout": 90
+  },
+  {
+   "id": "cnas-legislatie",
+   "nume": "CNAS – Legislație (concedii medicale, contribuții)",
+   "institutie": "CNAS",
+   "tip": "pagina_modificari",
+   "url": "https://cnas.ro/legislatie/",
+   "oficial": true,
+   "domenii_implicite": [
+    "Salarizare"
+   ],
+   "timeout": 90
+  },
+  {
+   "id": "anpis",
+   "nume": "ANPIS – indemnizații creștere copil, alocații, beneficii sociale",
+   "institutie": "ANPIS",
+   "tip": "pagina_linkuri",
+   "url": "https://www.mmanpis.ro/",
+   "oficial": true,
+   "model_link": "mmanpis\\.ro/(anpis|anunt|comunicat|indemniza|aloca)",
+   "domenii_implicite": [
+    "HR",
+    "Salarizare"
+   ]
+  },
+  {
+   "id": "anspdcp",
+   "nume": "ANSPDCP – GDPR: comunicate și sancțiuni",
+   "institutie": "ANSPDCP",
+   "tip": "pagina_linkuri",
+   "url": "https://www.dataprotection.ro/",
+   "oficial": true,
+   "model_link": "Comunicat_Presa",
+   "domenii_implicite": [
+    "HR"
+   ]
+  },
+  {
+   "id": "onrc-comunicate",
+   "nume": "Registrul Comerțului (ONRC) – comunicate",
+   "institutie": "ONRC",
+   "tip": "pagina_modificari",
+   "url": "https://www.onrc.ro/index.php/ro/media-content/comunicate-de-presa",
+   "oficial": true,
+   "domenii_implicite": [
+    "Contabilitate"
+   ],
+   "timeout": 90
+  },
+  {
+   "id": "ue-taxud",
+   "nume": "Comisia Europeană – Fiscalitate și vamă (în engleză)",
+   "institutie": "Comisia Europeană",
+   "tip": "rss",
+   "url": "https://taxation-customs.ec.europa.eu/node/2/rss_en",
+   "oficial": true,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "min-economiei",
+   "nume": "Ministerul Economiei – noutăți (IMM, Start-Up Nation)",
+   "institutie": "Ministerul Economiei",
+   "tip": "rss",
+   "url": "https://economie.gov.ro/feed/",
+   "oficial": true,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "consiliul-concurentei",
+   "nume": "Consiliul Concurenței",
+   "institutie": "Consiliul Concurenței",
+   "tip": "rss",
+   "url": "https://www.consiliulconcurentei.ro/feed/",
+   "oficial": true,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "concordia",
+   "nume": "Confederația Patronală Concordia – poziții fiscale și HR",
+   "institutie": "patronate",
+   "tip": "rss",
+   "url": "https://www.concordia.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "smartbill-blog",
+   "nume": "SmartBill – noutăți fiscale și contabile",
+   "institutie": "presă de specialitate",
+   "tip": "rss",
+   "url": "https://www.smartbill.ro/blog/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "Fiscalitate",
+    "Contabilitate"
+   ]
+  },
+  {
+   "id": "wearehr",
+   "nume": "We Are HR – resurse umane",
+   "institutie": "presă de specialitate",
+   "tip": "rss",
+   "url": "https://wearehr.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "HR"
+   ]
+  },
+  {
+   "id": "hr-romania",
+   "nume": "HR Romania",
+   "institutie": "presă de specialitate",
+   "tip": "rss",
+   "url": "https://www.hr-romania.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "HR"
+   ]
+  },
+  {
+   "id": "universul-juridic",
+   "nume": "Universul Juridic",
+   "institutie": "presă de specialitate",
+   "tip": "rss",
+   "url": "https://www.universuljuridic.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "juridice-essentials",
+   "nume": "Juridice.ro – Essentials",
+   "institutie": "presă de specialitate",
+   "tip": "rss",
+   "url": "https://www.juridice.ro/essentials/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "tribuna-economica",
+   "nume": "Tribuna Economică",
+   "institutie": "presă de specialitate",
+   "tip": "rss",
+   "url": "https://www.tribunaeconomica.ro/rss",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "hotnews-economie",
+   "nume": "HotNews – Economie",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://hotnews.ro/c/economie/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "digi24-economie",
+   "nume": "Digi24 – Economie",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.digi24.ro/rss/stiri/economie",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "mediafax-economic",
+   "nume": "Mediafax – Economic",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.mediafax.ro/rss/economic",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "agerpres-economic",
+   "nume": "Agerpres – Economic",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.agerpres.ro/economic/rss",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "newsro-economic",
+   "nume": "News.ro – Economic",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.news.ro/economic/rss",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "ziare-economie",
+   "nume": "Ziare.com – Economie",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://ziare.com/rss/economie.xml",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "libertatea-bani",
+   "nume": "Libertatea – Bani",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.libertatea.ro/bani/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "economedia",
+   "nume": "Economedia",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://economedia.ro/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "cursdeguvernare",
+   "nume": "Curs de Guvernare",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://cursdeguvernare.ro/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "bursa",
+   "nume": "Bursa",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.bursa.ro/_rss/?t=pcaps",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "forbes-ro",
+   "nume": "Forbes România",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.forbes.ro/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "economistul",
+   "nume": "Economistul",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.economistul.ro/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "revistabiz",
+   "nume": "Revista Biz",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.revistabiz.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "bankingnews",
+   "nume": "Banking News",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.bankingnews.ro/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "dailybusiness",
+   "nume": "Daily Business",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.dailybusiness.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "clubantreprenor",
+   "nume": "Club Antreprenor",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://clubantreprenor.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "financialintelligence",
+   "nume": "Financial Intelligence",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.financialintelligence.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "spotmedia",
+   "nume": "Spotmedia",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://spotmedia.ro/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "g4media",
+   "nume": "G4Media",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.g4media.ro/feed",
    "oficial": false,
    "filtru_cuvinte": true
   }
