@@ -1,0 +1,531 @@
+{
+  "_info": "Registrul de plafoane și valori. Valorile au fost verificate la 29.11.2026 pe baza surselor indicate în „surse_verificare” (acte normative și ghiduri de specialitate). Când apare o noutate care pare să modifice o valoare, aplicația propune actualizarea; nimic nu se schimbă fără confirmarea dumneavoastră.",
+  "valori": [
+    {
+      "id": "salariu_minim",
+      "nume": "Salariul minim brut pe țară",
+      "domeniu": "Salarizare",
+      "unitate": "lei",
+      "valoare": 4325,
+      "de_la": "2026-07-01",
+      "temei": "HG nr. 146/2026 (M. Of. din 13.03.2026)",
+      "verificat": true,
+      "nota": "Pentru 1 ianuarie 2027 nu s-a adoptat încă o hotărâre (la 27.11.2026 se discutau variante între 4.593 și 5.079 lei). Suma neimpozabilă de 200 lei (OUG nr. 89/2025) se aplică până la 31.12.2026.",
+      "cuvinte_cheie": [
+        "salariul minim brut",
+        "salariului minim brut",
+        "salariul de baza minim brut",
+        "salariul minim pe tara"
+      ],
+      "istoric": [
+        {
+          "valoare": 4050,
+          "de_la": "2025-01-01",
+          "temei": "HG nr. 1506/2024"
+        },
+        {
+          "valoare": 3700,
+          "de_la": "2024-07-01",
+          "temei": "HG nr. 598/2024"
+        }
+      ],
+      "surse_verificare": [
+        "https://www.undelucram.ro/ro/cumlucram/salariul-minim-2027-ramane-4325-lei-ce-urmeaza-2507",
+        "https://salariile.ro/noutati/salariul-minim-2027"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "cota_cas",
+      "nume": "Cota CAS (pensie) – salariat",
+      "domeniu": "Salarizare",
+      "unitate": "%",
+      "valoare": 25,
+      "de_la": "2018-01-01",
+      "temei": "Codul fiscal, art. 138",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "contributia de asigurari sociale",
+        "cota cas",
+        "cas datorat"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://upromania.ro/blog/contributii-salariu-cas-cass-impozit-pe-venit/",
+        "https://calculator-salariu.net/taxe-si-contributii.html"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "cota_cass",
+      "nume": "Cota CASS (sănătate)",
+      "domeniu": "Salarizare",
+      "unitate": "%",
+      "valoare": 10,
+      "de_la": "2018-01-01",
+      "temei": "Codul fiscal, art. 156",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "contributia de asigurari sociale de sanatate",
+        "cota cass"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://upromania.ro/blog/contributii-salariu-cas-cass-impozit-pe-venit/",
+        "https://calculator-salariu.net/taxe-si-contributii.html"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "cota_cam",
+      "nume": "Contribuția asiguratorie pentru muncă (CAM)",
+      "domeniu": "Salarizare",
+      "unitate": "%",
+      "valoare": 2.25,
+      "de_la": "2018-01-01",
+      "temei": "Codul fiscal, art. 220^3",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "contributia asiguratorie pentru munca",
+        "cota cam"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://upromania.ro/blog/contributii-salariu-cas-cass-impozit-pe-venit/",
+        "https://calculator-salariu.net/taxe-si-contributii.html"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "impozit_venit",
+      "nume": "Impozitul pe venitul din salarii",
+      "domeniu": "Salarizare",
+      "unitate": "%",
+      "valoare": 10,
+      "de_la": "2018-01-01",
+      "temei": "Codul fiscal, art. 64",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "impozitul pe venit",
+        "cota de impozit pe venit",
+        "impozit pe veniturile din salarii"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://upromania.ro/blog/contributii-salariu-cas-cass-impozit-pe-venit/",
+        "https://calculator-salariu.net/taxe-si-contributii.html"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "tichete_masa",
+      "nume": "Valoarea maximă a unui tichet de masă",
+      "domeniu": "Salarizare",
+      "unitate": "lei",
+      "valoare": 45,
+      "de_la": "2025-11-01",
+      "temei": "Legea nr. 201/2025; Ordinul MF/MMFTSS nr. 1.254/1.188/2026 (M. Of. nr. 830/30.09.2026) – 45 lei menținut pentru oct. 2026 – mar. 2027",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "tichetului de masa",
+        "tichetelor de masa",
+        "tichet de masa",
+        "tichete de masa"
+      ],
+      "istoric": [
+        {
+          "valoare": 40.18,
+          "de_la": null,
+          "temei": "valoare indexată anterioară"
+        }
+      ],
+      "surse_verificare": [
+        "https://monitorlegal.ro/munca/ordin-1254-1188-2026-valoare-indexata-tichet-masa-45-lei-semestrul-ii-2026/",
+        "https://www.dcbusiness.ro/tichetele-de-masa-din-octombrie-cat-pot-primi-angajatii-potrivit-ordinului-publicat_699144.html"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "plafon_cass_pf",
+      "nume": "Plafonul maxim CASS pentru venituri din afara salariilor",
+      "domeniu": "Salarizare",
+      "unitate": "salarii minime",
+      "valoare": 72,
+      "de_la": "2026-01-01",
+      "temei": "Codul fiscal, art. 170 alin. (1) – pentru veniturile realizate din 2026",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "plafonul maxim",
+        "salarii minime brute"
+      ],
+      "istoric": [
+        {
+          "valoare": 60,
+          "de_la": "2025-01-01",
+          "temei": "OUG nr. 156/2024"
+        },
+        {
+          "valoare": 24,
+          "de_la": "2023-01-01",
+          "temei": "Codul fiscal"
+        }
+      ],
+      "nota": "Actul de modificare apare citat diferit în surse (Legea nr. 239/2025 sau Legea nr. 141/2025). Declarația unică depusă în 2026 pentru veniturile din 2025 folosește încă plafonul de 60.",
+      "surse_verificare": [
+        "https://www.contzilla.ro/pfa-2026-norma-sau-sistem-real-cas-cass-impozit/",
+        "https://www.capital.ro/lovitura-fiscala-pentru-pfa-uri-cine-poate-plati-cu-4-860-de-lei-mai-mult-la-cass.html"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "tva_standard",
+      "nume": "Cota standard de TVA",
+      "domeniu": "Fiscalitate",
+      "unitate": "%",
+      "valoare": 21,
+      "de_la": "2025-08-01",
+      "temei": "Legea nr. 141/2025",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "cota standard de tva",
+        "cota standard a tva",
+        "cota standard"
+      ],
+      "istoric": [
+        {
+          "valoare": 19,
+          "de_la": "2017-01-01",
+          "temei": "Codul fiscal"
+        }
+      ],
+      "surse_verificare": [
+        "https://www.zarinacrm.ro/ghid-tva-firme-2026/"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "tva_redus",
+      "nume": "Cota redusă de TVA",
+      "domeniu": "Fiscalitate",
+      "unitate": "%",
+      "valoare": 11,
+      "de_la": "2025-08-01",
+      "temei": "Legea nr. 141/2025 (a înlocuit cotele de 9% și 5%)",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "cota redusa de tva",
+        "cota redusa"
+      ],
+      "istoric": [
+        {
+          "valoare": 9,
+          "de_la": "2017-01-01",
+          "temei": "Codul fiscal (și 5%)"
+        }
+      ],
+      "surse_verificare": [
+        "https://www.zarinacrm.ro/ghid-tva-firme-2026/"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "plafon_scutire_tva",
+      "nume": "Plafonul de scutire de TVA (regim special întreprinderi mici)",
+      "domeniu": "Fiscalitate",
+      "unitate": "lei",
+      "valoare": 395000,
+      "de_la": "2025-09-01",
+      "temei": "OG nr. 22/2025 (în vigoare de la 01.09.2025)",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "plafonul de scutire",
+        "regimul special de scutire",
+        "plafonul de 395.000",
+        "art. 310"
+      ],
+      "istoric": [
+        {
+          "valoare": 300000,
+          "de_la": "2025-01-01",
+          "temei": "OUG nr. 156/2024"
+        }
+      ],
+      "surse_verificare": [
+        "https://folositor.ro/ghid/plafon-tva",
+        "https://firmaromania.com/ro/blog/plafon-tva-2026/"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "plafon_tva_incasare",
+      "nume": "Plafonul pentru sistemul TVA la încasare",
+      "domeniu": "Fiscalitate",
+      "unitate": "lei",
+      "valoare": 5000000,
+      "de_la": "2026-03-01",
+      "temei": "OUG nr. 8/2026 (M. Of. nr. 147/25.02.2026)",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "tva la incasare",
+        "sistemul de tva la incasare"
+      ],
+      "istoric": [
+        {
+          "valoare": 4500000,
+          "de_la": null,
+          "temei": "Codul fiscal, art. 282"
+        }
+      ],
+      "urmatoare": {
+        "valoare": 5500000,
+        "de_la": "2027-01-01",
+        "temei": "OUG nr. 8/2026"
+      },
+      "surse_verificare": [
+        "https://static.anaf.ro/static/10/Anaf/legislatie/OUG_8_2026.pdf",
+        "https://iconta.eu/ghid/plafon-tva-la-incasare-2026"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "plafon_micro",
+      "nume": "Plafonul de venituri pentru microîntreprinderi",
+      "domeniu": "Fiscalitate",
+      "unitate": "euro",
+      "valoare": 100000,
+      "de_la": "2026-01-01",
+      "temei": "OUG nr. 156/2024, confirmat prin OUG nr. 89/2025",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "microintreprindere",
+        "microintreprinderilor",
+        "plafonul de venituri"
+      ],
+      "istoric": [
+        {
+          "valoare": 250000,
+          "de_la": "2025-01-01",
+          "temei": "OUG nr. 156/2024"
+        },
+        {
+          "valoare": 500000,
+          "de_la": "2024-01-01",
+          "temei": "Legea nr. 296/2023"
+        }
+      ],
+      "nota": "100.000 euro = 509.850 lei la cursul BNR din 31.12.2025.",
+      "surse_verificare": [
+        "https://www.money.ro/stiri/microintreprinderi-2026-cota-de-1-si-plafonul-de-100000-euro-mrp1hoc8",
+        "https://www.keez.ro/blog/din-2026-doar-firmele-cu-venituri-sub-100-000-euro-mai-pot-fi-micro-cum-te-afecteaza-noua-limitare-a-regimului-de-impozit-venit-microintreprindere.html"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "impozit_micro",
+      "nume": "Cota de impozit pe veniturile microîntreprinderilor",
+      "domeniu": "Fiscalitate",
+      "unitate": "%",
+      "valoare": 1,
+      "de_la": "2026-01-01",
+      "temei": "OUG nr. 89/2025 (a eliminat cota de 3%)",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "impozitul pe veniturile microintreprinderilor",
+        "cota de impozitare a microintreprinderilor"
+      ],
+      "istoric": [
+        {
+          "valoare": 3,
+          "de_la": "2024-01-01",
+          "temei": "Legea nr. 296/2023 (1% sau 3%)"
+        }
+      ],
+      "surse_verificare": [
+        "https://bono.ro/blog/impozit-micro-obligatii-fiscale-pentru-microintreprinderi"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "impozit_profit",
+      "nume": "Cota de impozit pe profit",
+      "domeniu": "Fiscalitate",
+      "unitate": "%",
+      "valoare": 16,
+      "de_la": "2005-01-01",
+      "temei": "Codul fiscal, art. 17",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "cota de impozit pe profit",
+        "impozitul pe profit"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://assets.kpmg.com/content/dam/kpmgsites/ro/pdf/2026/tax-card-2026-RO.pdf.coredownload.inline.pdf"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "impozit_dividende",
+      "nume": "Impozitul pe dividende",
+      "domeniu": "Fiscalitate",
+      "unitate": "%",
+      "valoare": 16,
+      "de_la": "2026-01-01",
+      "temei": "Legea nr. 141/2025 – pentru dividendele distribuite de la 01.01.2026",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "impozitul pe dividende",
+        "impozit pe dividende",
+        "dividendelor"
+      ],
+      "istoric": [
+        {
+          "valoare": 10,
+          "de_la": "2025-01-01",
+          "temei": "OUG nr. 156/2024"
+        },
+        {
+          "valoare": 8,
+          "de_la": "2023-01-01",
+          "temei": "Codul fiscal"
+        }
+      ],
+      "surse_verificare": [
+        "https://www.money.ro/stiri/microintreprinderi-2026-cota-de-1-si-plafonul-de-100000-euro-mrp1hoc8"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "plafon_aic",
+      "nume": "Plafonul pentru achiziții intracomunitare de bunuri",
+      "domeniu": "Fiscalitate",
+      "unitate": "euro",
+      "valoare": 10000,
+      "de_la": null,
+      "temei": "Codul fiscal, art. 268",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "achizitii intracomunitare",
+        "plafonul pentru achizitii intracomunitare"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://www.fiscalitatea.ro/plafoane-fiscale-2026-24595/"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "co_minim",
+      "nume": "Durata minimă a concediului de odihnă anual",
+      "domeniu": "HR",
+      "unitate": "zile lucrătoare",
+      "valoare": 20,
+      "de_la": null,
+      "temei": "Codul muncii, art. 145",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "concediul de odihna anual",
+        "concediului de odihna"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://www.bugetul.ro/ce-drepturi-ai-la-locul-de-munca-in-perioada-de-proba-este-stipulat-clar-in-codul-muncii/"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "proba_executie",
+      "nume": "Perioada maximă de probă – funcții de execuție",
+      "domeniu": "HR",
+      "unitate": "zile",
+      "valoare": 90,
+      "de_la": null,
+      "temei": "Codul muncii, art. 31",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "perioada de proba"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://www.bugetul.ro/ce-drepturi-ai-la-locul-de-munca-in-perioada-de-proba-este-stipulat-clar-in-codul-muncii/"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "proba_conducere",
+      "nume": "Perioada maximă de probă – funcții de conducere",
+      "domeniu": "HR",
+      "unitate": "zile",
+      "valoare": 120,
+      "de_la": null,
+      "temei": "Codul muncii, art. 31",
+      "verificat": true,
+      "cuvinte_cheie": [
+        "perioada de proba",
+        "functii de conducere"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://www.bugetul.ro/ce-drepturi-ai-la-locul-de-munca-in-perioada-de-proba-este-stipulat-clar-in-codul-muncii/"
+      ],
+      "verificat_la": "2026-11-29"
+    },
+    {
+      "id": "plafon_mijloc_fix",
+      "nume": "Valoarea minimă de intrare a unui mijloc fix (fiscal)",
+      "domeniu": "Contabilitate",
+      "unitate": "lei",
+      "valoare": 5000,
+      "de_la": "2026-01-01",
+      "temei": "OUG nr. 8/2026 (M. Of. nr. 147/25.02.2026) – pentru bunurile intrate din 2026",
+      "verificat": true,
+      "verificat_la": "2026-11-29",
+      "nota": "Mijloacele fixe între 2.500 și 5.000 lei intrate până la 31.12.2025 se amortizează în continuare după planul inițial. La anul fiscal modificat se aplică din primul an fiscal care începe în 2026.",
+      "cuvinte_cheie": [
+        "plafonul pentru mijloace fixe",
+        "plafonul mijloacelor fixe",
+        "plafon mijloace fixe",
+        "pragul pentru mijloace fixe",
+        "pragul mijloacelor fixe",
+        "limita minima a valorii de intrare",
+        "valoare de intrare mai mare de",
+        "valoarea de intrare mai mare decat",
+        "limita de 2.500 lei",
+        "limita de 5.000 lei"
+      ],
+      "istoric": [
+        {
+          "valoare": 2500,
+          "de_la": null,
+          "temei": "HG nr. 2139/2004 / Codul fiscal"
+        }
+      ],
+      "surse_verificare": [
+        "https://www.contzilla.ro/plafon-mijloace-fixe-2026-si-alte-noutati/",
+        "https://contabilul.manager.ro/a/29888/plafon-mijloace-fixe-2026-ce-tratament-contabil-se-aplica-inainte-si-dupa-majorare.html"
+      ]
+    },
+    {
+      "id": "suma_neimpozabila_sm",
+      "nume": "Suma neimpozabilă la salariul minim (fără impozit și contribuții)",
+      "domeniu": "Salarizare",
+      "unitate": "lei",
+      "valoare": 200,
+      "de_la": "2026-07-01",
+      "temei": "OUG nr. 89/2025 – aplicabilă până la 31.12.2026",
+      "verificat": true,
+      "verificat_la": "2026-11-29",
+      "nota": "Expiră la 31.12.2026 dacă nu este prelungită; fără prelungire, salariul minim net scade din ianuarie 2027.",
+      "cuvinte_cheie": [
+        "suma de 200 de lei",
+        "suma de 200 lei",
+        "200 de lei neimpozabil",
+        "nu se includ in baza de calcul"
+      ],
+      "istoric": [],
+      "surse_verificare": [
+        "https://salariile.ro/noutati/salariul-minim-2027"
+      ]
+    }
+  ]
+}
