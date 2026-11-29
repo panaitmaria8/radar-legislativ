@@ -1,0 +1,303 @@
+{
+ "_info": "Surse monitorizate. tip: rss | pagina_linkuri (anunță linkurile noi apărute pe pagină) | pagina_modificari (anunță orice modificare a textului paginii). filtru_cuvinte=true: se păstrează doar articolele relevante pentru contabilitate/fiscalitate/HR/salarizare. Puteți adăuga surse noi sau dezactiva cu \"activ\": false. Sursele noi incluse în actualizările aplicației se adaugă automat; pentru a renunța definitiv la una, puneți \"activ\": false (nu o ștergeți).",
+ "surse": [
+  {
+   "id": "mf-proiecte",
+   "nume": "Ministerul Finanțelor – Proiecte de acte normative",
+   "institutie": "MF",
+   "tip": "pagina_linkuri",
+   "url": "https://mfinante.gov.ro/ro/acasa/transparenta/proiecte-acte-normative",
+   "oficial": true,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "mf-aprobate",
+   "nume": "Ministerul Finanțelor – Acte normative aprobate",
+   "institutie": "MF",
+   "tip": "pagina_linkuri",
+   "url": "https://mfinante.gov.ro/ro/acasa/transparenta/acte-normative-aprobate",
+   "oficial": true,
+   "domenii_implicite": [
+    "Contabilitate",
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "mf-noutati",
+   "nume": "Ministerul Finanțelor – Noutăți",
+   "institutie": "MF",
+   "tip": "pagina_linkuri",
+   "url": "https://mfinante.gov.ro/ro/despre-minister/noutati",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "anaf-acasa",
+   "nume": "ANAF – Comunicate și noutăți",
+   "institutie": "ANAF",
+   "tip": "pagina_linkuri",
+   "timeout": 90,
+   "url": "https://www.anaf.ro/anaf/internet/ANAF/acasa/",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "lungime_minima_titlu": 30,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "anaf-calendar",
+   "nume": "ANAF – Calendarul obligațiilor fiscale",
+   "institutie": "ANAF",
+   "tip": "pagina_modificari",
+   "timeout": 90,
+   "url": "https://www.anaf.ro/anaf/internet/ANAF/servicii_online/calendar_obligatii_fiscale",
+   "oficial": true,
+   "importanta": "ridicata",
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "mmuncii-rss",
+   "nume": "Ministerul Muncii – Noutăți și proiecte",
+   "institutie": "MMFTSS",
+   "tip": "rss",
+   "url": "https://mmuncii.gov.ro/feed",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "HR"
+   ]
+  },
+  {
+   "id": "mmuncii-legislatie",
+   "nume": "Ministerul Muncii – Legislație piața muncii",
+   "institutie": "MMFTSS",
+   "tip": "pagina_linkuri",
+   "url": "https://mmuncii.gov.ro/legislatie-piata-muncii/",
+   "oficial": true,
+   "domenii_implicite": [
+    "HR"
+   ]
+  },
+  {
+   "id": "itm",
+   "nume": "Inspecția Muncii – Noutăți (REGES-ONLINE, controale)",
+   "institutie": "IM",
+   "tip": "pagina_linkuri",
+   "url": "https://www.inspectiamuncii.ro/",
+   "oficial": true,
+   "domenii_implicite": [
+    "HR"
+   ]
+  },
+  {
+   "id": "cnas-rss",
+   "nume": "CNAS – Comunicate (concedii medicale, FNUASS)",
+   "institutie": "CNAS",
+   "tip": "rss",
+   "url": "https://cnas.ro/feed/",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "Salarizare"
+   ]
+  },
+  {
+   "id": "cnpp-rss",
+   "nume": "Casa Națională de Pensii Publice",
+   "institutie": "CNPP",
+   "tip": "rss",
+   "url": "https://www.cnpp.ro/feed",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "Salarizare"
+   ]
+  },
+  {
+   "id": "ccf-rss",
+   "nume": "Camera Consultanților Fiscali",
+   "institutie": "CCF",
+   "tip": "rss",
+   "url": "https://www.ccfiscali.ro/feed/",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "juridice-rss",
+   "nume": "Juridice.ro – știri juridice",
+   "institutie": "presă de specialitate",
+   "tip": "rss",
+   "url": "https://www.juridice.ro/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "economica-rss",
+   "nume": "Economica.net – știri economice",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.economica.net/feed",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "sgg-agenda",
+   "nume": "Guvernul (SGG) – Proiecte pe agenda ședinței de Guvern",
+   "institutie": "SGG",
+   "tip": "rss",
+   "url": "https://sgg.gov.ro/1/feed/",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "fereastra_text": 30000,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "gov-sedinte",
+   "nume": "Guvernul – Acte normative adoptate în ședințe",
+   "institutie": "Guvernul României",
+   "tip": "pagina_linkuri",
+   "url": "https://gov.ro/ro/guvernul/sedinte-guvern",
+   "model_link": "sedinte-guvern/",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "fereastra_text": 30000,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "ccr-rss",
+   "nume": "Curtea Constituțională – decizii și comunicate",
+   "institutie": "CCR",
+   "tip": "rss",
+   "url": "https://www.ccr.ro/feed/",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "fereastra_text": 20000
+  },
+  {
+   "id": "anaf-formulare",
+   "nume": "ANAF – Formulare și programe de completare (versiuni noi)",
+   "institutie": "ANAF",
+   "tip": "pagina_modificari",
+   "url": "https://static.anaf.ro/static/10/Anaf/Declaratii_R/descarcare_declaratii.htm",
+   "oficial": true,
+   "importanta": "ridicata",
+   "timeout": 90,
+   "domenii_implicite": [
+    "Fiscalitate",
+    "Salarizare"
+   ]
+  },
+  {
+   "id": "anaf-info-depunere",
+   "nume": "ANAF – Informații depunere declarații persoane juridice",
+   "institutie": "ANAF",
+   "tip": "pagina_modificari",
+   "url": "https://static.anaf.ro/static/10/Anaf/Declaratii_R/Informatii_decl_electr.htm",
+   "oficial": true,
+   "timeout": 90,
+   "domenii_implicite": [
+    "Fiscalitate"
+   ]
+  },
+  {
+   "id": "efactura-tehnic",
+   "nume": "RO e-Factura – Informații tehnice",
+   "institutie": "MF / ANAF",
+   "tip": "pagina_modificari",
+   "url": "https://mfinante.gov.ro/ro/web/efactura/informatii-tehnice",
+   "oficial": true,
+   "importanta": "ridicata",
+   "domenii_implicite": [
+    "Fiscalitate",
+    "Contabilitate"
+   ]
+  },
+  {
+   "id": "reges-itm",
+   "nume": "Inspecția Muncii – REGES-ONLINE",
+   "institutie": "IM",
+   "tip": "pagina_modificari",
+   "url": "https://www.inspectiamuncii.ro/reges",
+   "oficial": true,
+   "importanta": "ridicata",
+   "domenii_implicite": [
+    "HR"
+   ]
+  },
+  {
+   "id": "anofm-rss",
+   "nume": "ANOFM – Agenția pentru Ocuparea Forței de Muncă",
+   "institutie": "ANOFM",
+   "tip": "rss",
+   "url": "https://www.anofm.ro/feed/",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "HR"
+   ]
+  },
+  {
+   "id": "ceccar",
+   "nume": "CECCAR – noutăți pentru profesia contabilă",
+   "institutie": "CECCAR",
+   "tip": "pagina_linkuri",
+   "url": "https://ceccar.ro/ro/",
+   "oficial": true,
+   "filtru_cuvinte": true,
+   "domenii_implicite": [
+    "Contabilitate"
+   ]
+  },
+  {
+   "id": "contzilla-rss",
+   "nume": "Contzilla – practică contabilă și fiscală",
+   "institutie": "presă de specialitate",
+   "tip": "rss",
+   "url": "https://www.contzilla.ro/feed/",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "startupcafe-rss",
+   "nume": "StartupCafe – știri pentru firme",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.startupcafe.ro/rss",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "profit-rss",
+   "nume": "Profit.ro – știri economice",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.profit.ro/rss",
+   "oficial": false,
+   "filtru_cuvinte": true
+  },
+  {
+   "id": "zf-rss",
+   "nume": "Ziarul Financiar",
+   "institutie": "presă",
+   "tip": "rss",
+   "url": "https://www.zf.ro/rss",
+   "oficial": false,
+   "filtru_cuvinte": true
+  }
+ ]
+}
