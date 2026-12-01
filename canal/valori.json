@@ -277,15 +277,16 @@
         }
       ],
       "urmatoare": {
-        "valoare": 5500000,
+        "valoare": 5500000.0,
         "de_la": "2027-01-01",
-        "temei": "OUG nr. 8/2026"
+        "temei": "OUG 8/2026"
       },
       "surse_verificare": [
         "https://static.anaf.ro/static/10/Anaf/legislatie/OUG_8_2026.pdf",
         "https://iconta.eu/ghid/plafon-tva-la-incasare-2026"
       ],
-      "verificat_la": "2026-11-29"
+      "verificat_la": "2026-11-29",
+      "actualizat": "2026-12-01T23:22:48"
     },
     {
       "id": "plafon_micro",
