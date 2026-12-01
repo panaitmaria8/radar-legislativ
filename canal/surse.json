@@ -1,5 +1,5 @@
 {
- "_info": "Surse monitorizate. tip: rss | pagina_linkuri (anunță linkurile noi apărute pe pagină) | pagina_modificari (anunță orice modificare a textului paginii). filtru_cuvinte=true: se păstrează doar articolele relevante pentru contabilitate/fiscalitate/HR/salarizare. Puteți adăuga surse noi sau dezactiva cu \"activ\": false. Sursele noi incluse în actualizările aplicației se adaugă automat; pentru a renunța definitiv la una, puneți \"activ\": false (nu o ștergeți).",
+ "_info": "Surse monitorizate. tip: rss | pagina_linkuri (anunță linkurile noi apărute pe pagină) | pagina_modificari (anunță orice modificare a textului paginii). filtru_cuvinte=true: se păstrează doar articolele relevante pentru contabilitate/fiscalitate/HR/salarizare. Puteți adăuga surse noi sau dezactiva cu \"activ\": false. Sursele noi incluse în actualizările aplicației se adaugă automat; pentru a renunța definitiv la una, puneți \"activ\": false (nu o ștergeți). presa_generala=true: știrea trebuie să aibă în titlu un termen de specialitate (TVA, D112, Codul muncii etc.); declarațiile politice și opiniile sunt ignorate.",
  "surse": [
   {
    "id": "mf-proiecte",
@@ -151,7 +151,8 @@
    "tip": "rss",
    "url": "https://www.economica.net/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "sgg-agenda",
@@ -281,7 +282,8 @@
    "tip": "rss",
    "url": "https://www.startupcafe.ro/rss",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "profit-rss",
@@ -290,7 +292,8 @@
    "tip": "rss",
    "url": "https://www.profit.ro/rss",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "zf-rss",
@@ -299,7 +302,8 @@
    "tip": "rss",
    "url": "https://www.zf.ro/rss",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "gov-rss",
@@ -513,7 +517,8 @@
    "tip": "rss",
    "url": "https://www.concordia.ro/feed/",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "smartbill-blog",
@@ -586,7 +591,8 @@
    "tip": "rss",
    "url": "https://hotnews.ro/c/economie/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "digi24-economie",
@@ -595,7 +601,8 @@
    "tip": "rss",
    "url": "https://www.digi24.ro/rss/stiri/economie",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "mediafax-economic",
@@ -604,7 +611,8 @@
    "tip": "rss",
    "url": "https://www.mediafax.ro/rss/economic",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "agerpres-economic",
@@ -613,7 +621,8 @@
    "tip": "rss",
    "url": "https://www.agerpres.ro/economic/rss",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "newsro-economic",
@@ -622,7 +631,9 @@
    "tip": "rss",
    "url": "https://www.news.ro/economic/rss",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "activ": false,
+   "nota": "Oprită: aducea mai mult știri generale decât informații utile pentru contabilitate."
   },
   {
    "id": "ziare-economie",
@@ -631,7 +642,8 @@
    "tip": "rss",
    "url": "https://ziare.com/rss/economie.xml",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "libertatea-bani",
@@ -640,7 +652,9 @@
    "tip": "rss",
    "url": "https://www.libertatea.ro/bani/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "activ": false,
+   "nota": "Oprită: aducea mai mult știri generale decât informații utile pentru contabilitate."
   },
   {
    "id": "economedia",
@@ -649,7 +663,8 @@
    "tip": "rss",
    "url": "https://economedia.ro/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "cursdeguvernare",
@@ -658,7 +673,8 @@
    "tip": "rss",
    "url": "https://cursdeguvernare.ro/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "bursa",
@@ -667,7 +683,10 @@
    "tip": "rss",
    "url": "https://www.bursa.ro/_rss/?t=pcaps",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true,
+   "activ": false,
+   "nota": "Oprită: site-ul refuză des citirea automată (HTTP 429)."
   },
   {
    "id": "forbes-ro",
@@ -676,7 +695,9 @@
    "tip": "rss",
    "url": "https://www.forbes.ro/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "activ": false,
+   "nota": "Oprită: aducea mai mult știri generale decât informații utile pentru contabilitate."
   },
   {
    "id": "economistul",
@@ -685,7 +706,9 @@
    "tip": "rss",
    "url": "https://www.economistul.ro/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "activ": false,
+   "nota": "Oprită: aducea mai mult știri generale decât informații utile pentru contabilitate."
   },
   {
    "id": "revistabiz",
@@ -694,7 +717,9 @@
    "tip": "rss",
    "url": "https://www.revistabiz.ro/feed/",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "activ": false,
+   "nota": "Oprită: aducea mai mult știri generale decât informații utile pentru contabilitate."
   },
   {
    "id": "bankingnews",
@@ -703,7 +728,8 @@
    "tip": "rss",
    "url": "https://www.bankingnews.ro/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "dailybusiness",
@@ -712,7 +738,8 @@
    "tip": "rss",
    "url": "https://www.dailybusiness.ro/feed/",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "clubantreprenor",
@@ -721,7 +748,8 @@
    "tip": "rss",
    "url": "https://clubantreprenor.ro/feed/",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "presa_generala": true
   },
   {
    "id": "financialintelligence",
@@ -730,7 +758,9 @@
    "tip": "rss",
    "url": "https://www.financialintelligence.ro/feed/",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "activ": false,
+   "nota": "Oprită: aducea mai mult știri generale decât informații utile pentru contabilitate."
   },
   {
    "id": "spotmedia",
@@ -739,7 +769,9 @@
    "tip": "rss",
    "url": "https://spotmedia.ro/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "activ": false,
+   "nota": "Oprită: aducea mai mult știri generale decât informații utile pentru contabilitate."
   },
   {
    "id": "g4media",
@@ -748,7 +780,9 @@
    "tip": "rss",
    "url": "https://www.g4media.ro/feed",
    "oficial": false,
-   "filtru_cuvinte": true
+   "filtru_cuvinte": true,
+   "activ": false,
+   "nota": "Oprită: aducea mai mult știri generale decât informații utile pentru contabilitate."
   }
  ]
 }
