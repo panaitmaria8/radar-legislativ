@@ -1,11 +1,11 @@
 {
- "versiune_aplicatie": "2.2.2",
- "publicat": "2026-12-01T23:19:56",
+ "versiune_aplicatie": "2.2.3",
+ "publicat": "2026-12-02T00:10:31",
  "publicat_de": "",
  "pagina_descarcare": "https://github.com/panaitmaria8/radar-legislativ/releases/latest",
  "fisiere": {
   "valori": {
-   "versiune": "20261129183056"
+   "versiune": "20261202001031"
   },
   "surse": {
    "versiune": "20261201231956"
@@ -15,9 +15,9 @@
   }
  },
  "cod": {
-  "versiune": "2.2.2",
-  "fisier": "cod/radar-2.2.2.zip",
-  "sha256": "0ad5b479813b27223203c28f0b2488156df470d1e4d75e412060d59f1899bdbc",
+  "versiune": "2.2.3",
+  "fisier": "cod/radar-2.2.3.zip",
+  "sha256": "b0599a4a7a0e2c0c6565a85b6ba4a7d45264ac49c577e9cba990df5c6d6ee5e1",
   "kit_minim": "2.2.0"
  }
 }
